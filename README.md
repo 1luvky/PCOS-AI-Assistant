@@ -269,6 +269,8 @@ python3 -m src.ingestion.run_ingest --force
 
 ---
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1PVqy7EpJrK35XT2RTjvr-wAcbYqpas8K?usp=sharing)
+
 ## Dataset & Model Credits
 
 | Component | Source |
